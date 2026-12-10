@@ -4,8 +4,7 @@ A realistic, evidence-based 12-slide interactive science presentation about the 
 
 ## Features
 
-- 12 responsive presentation slides
+- 12 science slides
+- A 13th-slide Moon debris mini-game
+- Responsive layout
 - Keyboard and button navigation
-- Scientific terminology and uncertainty notes
-- Dark, observation-inspired visual design
-- Mobile-friendly layout
